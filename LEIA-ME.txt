@@ -1,0 +1,16 @@
+CAIO LAUNCHER - como gerar o APK sem Android Studio
+
+1) Crie uma conta gratuita em github.com (se ainda nao tiver).
+2) Clique em "+" > "New repository". De um nome (ex: caio-launcher), deixe Public ou Private e crie.
+3) Na pagina do repositorio, clique em "uploading an existing file" e arraste TODO o conteudo desta pasta
+   (app, .github, build.gradle, settings.gradle, gradle.properties...). Clique em "Commit changes".
+   - Se a pasta ".github" nao subir (ela e oculta), clique em "Add file" > "Create new file", digite
+     .github/workflows/build.yml no nome e cole o conteudo do arquivo build.yml desta pasta.
+4) Abra a aba "Actions". O workflow "Build APK" roda sozinho (leva uns 3 a 5 minutos).
+   Se nao rodar, clique em "Build APK" > "Run workflow".
+5) Quando ficar verde, clique na execucao e baixe "caio-launcher-apk" na parte de baixo (Artifacts).
+   Descompacte o .zip: dentro esta o app-debug.apk.
+6) Arraste o app-debug.apk para dentro do BlueStacks para instalar.
+7) Aperte o botao Home do BlueStacks, escolha "Caio Launcher" e toque em "Sempre".
+
+Para voltar ao launcher antigo: Configuracoes do Android > Apps > Apps padrao > App de inicio.
